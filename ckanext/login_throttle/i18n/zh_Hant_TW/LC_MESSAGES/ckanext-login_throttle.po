@@ -27,7 +27,7 @@ msgstr ""
 "祝您有個美好的一天。\n"
 "\n"
 "--\n"
-"此信件是由 %(site_title)s（%(site_url)s）寄發"
+"此信件是由 %(site_title)s (%(site_url)s) 寄發"
 
 #: ckanext/login_throttle/templates/login_throttle/emails/lockout_mail.txt:1
 #, python-format
@@ -45,7 +45,7 @@ msgstr ""
 "\n"
 "基於安全考量，我們已暫時鎖定您的帳號。請至少等待 %(lockout_mins)s 分鐘後再嘗試登入。\n"
 "\n"
-"如果您想重設密碼，請點擊後方連結修改密碼：%(password_reset_url)s。\n"
+"如果您想重設密碼，請點擊後方連結修改密碼：%(password_reset_url)s 。\n"
 "\n"
 "如有其他疑問，請聯絡系統管理員。"
 
